@@ -1,0 +1,18 @@
+div{
+
+}
+
+.fllw-btn{
+    font-weight:800;
+    font-size: 18px;
+    font-family: ;
+    background-color: #ffffff;
+    border: 1px solid #cfd9de;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right:20px;
+    border-radius: 30px;
+    color:#0f1419;
+    text-align: center;
+}

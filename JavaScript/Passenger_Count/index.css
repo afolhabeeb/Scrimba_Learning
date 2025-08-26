@@ -1,0 +1,43 @@
+body{
+    background-image: url(images/pexels-jan-kroon-357445-1540005.jpg);
+    background-size: cover;
+    text-align: center;
+    font-family: "Roboto", "Google Sans Code", "Orbitron", "Jura", sans-serif;
+    font-style: normal;
+    color: #000814;
+    font-weight: bold;
+    /* text-shadow: 1px 1px 2px white; */
+}
+
+#container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+button {
+    border: none;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: white;
+    font-weight: bold;
+    width: 175px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+}
+
+#increment-btn {
+    background: #ae2012;
+    margin-right: 10px;
+}
+
+#save-btn {
+    background: #31572c;
+    margin-left: 10px;
+}
+
+.bold-font{
+    font-weight: bold;
+}
+p{
+    margin-top: 40px;
+}
+

@@ -1,0 +1,19 @@
+body{
+    background: whitesmoke;
+    color: whitesmoke;
+    font-family: 'Rammetto One', cursive;
+
+}
+
+.ad{
+    background: url('/Scrimba\ Learning/space-exploration/images/Space-Stars.gif');
+    background-size: cover;
+    border: 2px solid #A3BC71;
+    text-align: center;
+    padding: 10px 20px;
+}
+.cta{
+    border: 2px solid #A3BC71;
+    padding: 5px 10px;
+    background: #8F4737;
+}
